@@ -28,7 +28,7 @@
           "transactions_since_previous_sample": 726852
         }
       },
-      "data_age_seconds": 569.022,
+      "data_age_seconds": 633.533,
       "stale_fields_retained": [],
       "status": "fresh"
     },
@@ -71,37 +71,37 @@
           "total_supply_apt": 1212538882.0894954
         }
       },
-      "data_age_seconds": 0.716,
+      "data_age_seconds": 65.227,
       "stale_fields_retained": [],
       "status": "fresh"
     },
     "slow": {
       "cache_used": false,
-      "collected_at_utc": "2026-12-04T12:11:13.418Z",
+      "collected_at_utc": "2026-12-04T18:11:36.318Z",
       "data": {
         "competition": {
           "aptos": {
             "dex_volume_24h_usd": 3464468.0,
-            "stablecoin_circulating_usd": 796094327.8117223,
-            "tvl_usd": 36838748.81353835
+            "stablecoin_circulating_usd": 796238621.8444917,
+            "tvl_usd": 37031376.52985685
           },
           "solana": {
             "dex_volume_24h_usd": 2532778955.67,
-            "stablecoin_circulating_usd": 11731595308.824839,
-            "tvl_usd": 4404859654.233633
+            "stablecoin_circulating_usd": 12074452702.631676,
+            "tvl_usd": 4326471111.935716
           },
           "sui": {
             "dex_volume_24h_usd": 76373955.0,
-            "stablecoin_circulating_usd": 657022245.9014963,
-            "tvl_usd": 349707132.041909
+            "stablecoin_circulating_usd": 508714508.6058503,
+            "tvl_usd": 351486421.9493345
           }
         },
         "ecosystem": {
           "decibel": {
-            "open_interest_metric_24h_usd": 2008341.0,
+            "open_interest_metric_24h_usd": 2137394.0,
             "perpetual_volume_24h_usd": null,
             "perpetual_volume_status": "unavailable_defillama_derivatives_endpoint_http_402",
-            "protocol_revenue_24h_usd": 95280.0,
+            "protocol_revenue_24h_usd": 89760.0,
             "protocol_revenue_7d_usd": 168375.0,
             "source": "DefiLlama public Decibel summaries"
           },
@@ -115,10 +115,10 @@
           "burned_status": "not_separable_from_supply_delta",
           "legacy_staking_rate_denominator": "1000000000",
           "legacy_staking_rate_numerator": "15981",
-          "net_supply_change_since_previous_sample_apt": 11411.829962015152,
+          "net_supply_change_since_previous_sample_apt": 11045.228355407715,
           "next_unlock_amount_apt": null,
           "next_unlock_time_utc": null,
-          "onchain_total_supply_apt": 1212531544.678384,
+          "onchain_total_supply_apt": 1212542589.9067395,
           "staking_new_issuance_apt": null,
           "staking_new_issuance_status": "not_separable_from_supply_delta",
           "staking_reward_rate_per_epoch": 5.936073059360704e-06,
@@ -126,17 +126,17 @@
           "unlock_status": "unavailable_no_verified_official_machine_readable_endpoint"
         }
       },
-      "data_age_seconds": 21563.619,
+      "data_age_seconds": 5.23,
       "stale_fields_retained": [],
       "status": "fresh"
     }
   },
   "data_age_seconds": {
-    "chain": 569.022,
-    "market": 0.716,
-    "slow": 21563.619
+    "chain": 633.533,
+    "market": 65.227,
+    "slow": 5.23
   },
-  "generated_at_utc": "2026-12-04T18:10:37.036Z",
+  "generated_at_utc": "2026-12-04T18:11:41.547Z",
   "integrity": {
     "all_categories_present": true,
     "generation_consistent": true,
@@ -221,42 +221,42 @@
     "slow": {
       "aptos_staking_config": {
         "attempts": 1,
-        "elapsed_ms": 91,
+        "elapsed_ms": 124,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "aptos_staking_rewards": {
         "attempts": 1,
-        "elapsed_ms": 88,
+        "elapsed_ms": 96,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "aptos_supply_view": {
         "attempts": 1,
-        "elapsed_ms": 158,
+        "elapsed_ms": 358,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "defillama_chains": {
         "attempts": 1,
-        "elapsed_ms": 48,
+        "elapsed_ms": 35,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "defillama_decibel_open_interest": {
         "attempts": 1,
-        "elapsed_ms": 832,
+        "elapsed_ms": 851,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "defillama_decibel_revenue": {
         "attempts": 1,
-        "elapsed_ms": 801,
+        "elapsed_ms": 40,
         "error": null,
         "ok": true,
         "status_code": 200
@@ -270,28 +270,28 @@
       },
       "defillama_dex_solana": {
         "attempts": 1,
-        "elapsed_ms": 1221,
+        "elapsed_ms": 1196,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "defillama_dex_sui": {
         "attempts": 1,
-        "elapsed_ms": 1015,
+        "elapsed_ms": 967,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "defillama_stablecoins": {
         "attempts": 1,
-        "elapsed_ms": 66,
+        "elapsed_ms": 750,
         "error": null,
         "ok": true,
         "status_code": 200
       }
     }
   },
-  "request_id": "640745293dc34497b1782aafc9be7c08",
+  "request_id": "6cff5f186b514455a98f051c6c4ca08d",
   "schema_version": "apt-pipeline-v1",
   "source": [
     "Binance",
@@ -312,8 +312,8 @@
       "coingecko": "2026-12-04T18:08:52.000Z"
     },
     "slow": {
-      "aptos_fullnode": "2026-12-04T12:11:13.418Z",
-      "defillama": "2026-12-04T12:11:13.418Z"
+      "aptos_fullnode": "2026-12-04T18:11:36.318Z",
+      "defillama": "2026-12-04T18:11:36.318Z"
     }
   },
   "symbol": "APTUSDT"
