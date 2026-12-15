@@ -1,0 +1,320 @@
+{
+  "cache_used": false,
+  "data": {
+    "chain": {
+      "cache_used": false,
+      "collected_at_utc": "2026-12-15T10:00:58.622Z",
+      "data": {
+        "defi": {
+          "dex_volume_24h_usd": 1685159.36,
+          "perpetual_volume_24h_usd": null,
+          "perpetual_volume_status": "unavailable_defillama_endpoint_http_402",
+          "protocol_fees_24h_usd": 23108.66,
+          "rwa_status": "unavailable_defillama_plan_or_no_verified_free_endpoint",
+          "rwa_value_usd": null,
+          "stablecoin_circulating_usd": 739713578.69134,
+          "tvl_usd": 26728288.2444703
+        },
+        "network": {
+          "active_addresses_24h": null,
+          "active_addresses_status": "unavailable_without_persistent_indexer",
+          "block_height": 1253631397,
+          "chain_id": 1,
+          "epoch": 18367,
+          "ledger_version": 8512658771,
+          "network_fees_24h_apt": null,
+          "network_fees_status": "unavailable_without_full_transaction_aggregation",
+          "sample_interval_seconds": 3596.225,
+          "transactions_since_previous_sample": 571589
+        }
+      },
+      "data_age_seconds": 3568.099,
+      "stale_fields_retained": [],
+      "status": "fresh"
+    },
+    "market": {
+      "cache_used": false,
+      "collected_at_utc": "2026-12-15T11:00:13.477Z",
+      "data": {
+        "cross_validation": {
+          "absolute_divergence_bps": 4.908113549363845,
+          "binance_spot_price_usd": 0.3198,
+          "coingecko_price_usd": 0.319957,
+          "within_100_bps": true
+        },
+        "perpetual": {
+          "index_price_usd": 0.3201325,
+          "last_funding_rate": -0.00017643,
+          "last_price_usd": 0.3196,
+          "mark_price_usd": 0.319684,
+          "next_funding_time_utc": "2026-12-15T16:00:00.000Z",
+          "open_interest_apt": 29118689.2,
+          "quote_volume_24h_usd": 21701002.49985,
+          "source": "Binance USD-M futures public API",
+          "volume_24h_apt": 66939020.8
+        },
+        "spot": {
+          "change_24h_percent": -3.993,
+          "high_24h_usd": 0.3397,
+          "low_24h_usd": 0.3144,
+          "price_usd": 0.3198,
+          "quote_volume_24h_usd": 2204212.296519,
+          "source": "Binance spot public API",
+          "volume_24h_apt": 6818817.66
+        },
+        "valuation_and_supply": {
+          "circulating_supply_apt": 894990572.5477448,
+          "fully_diluted_valuation_usd": 388117803.0,
+          "market_cap_usd": 286358693.0,
+          "max_supply_apt": 2100000000.0,
+          "source": "CoinGecko coin market data",
+          "total_supply_apt": 1213030310.9349594
+        }
+      },
+      "data_age_seconds": 13.244,
+      "stale_fields_retained": [],
+      "status": "fresh"
+    },
+    "slow": {
+      "cache_used": false,
+      "collected_at_utc": "2026-12-15T06:12:13.403Z",
+      "data": {
+        "competition": {
+          "aptos": {
+            "dex_volume_24h_usd": 1685159.36,
+            "stablecoin_circulating_usd": 740158509.4638243,
+            "tvl_usd": 26729991.326352134
+          },
+          "solana": {
+            "dex_volume_24h_usd": 822909454.11,
+            "stablecoin_circulating_usd": 12732504656.270088,
+            "tvl_usd": 3920090585.921584
+          },
+          "sui": {
+            "dex_volume_24h_usd": 16232577.48,
+            "stablecoin_circulating_usd": 518408750.67926985,
+            "tvl_usd": 327222226.777243
+          }
+        },
+        "ecosystem": {
+          "decibel": {
+            "open_interest_metric_24h_usd": 1960052.0,
+            "perpetual_volume_24h_usd": null,
+            "perpetual_volume_status": "unavailable_defillama_derivatives_endpoint_http_402",
+            "protocol_revenue_24h_usd": 9827.0,
+            "protocol_revenue_7d_usd": 58746.0,
+            "source": "DefiLlama public Decibel summaries"
+          },
+          "shelby": {
+            "business_metrics": null,
+            "status": "unavailable_no_verified_public_machine_readable_business_endpoint"
+          }
+        },
+        "tokenomics": {
+          "burned_apt": null,
+          "burned_status": "not_separable_from_supply_delta",
+          "legacy_staking_rate_denominator": "1000000000",
+          "legacy_staking_rate_numerator": "15981",
+          "net_supply_change_since_previous_sample_apt": 11575.795423984528,
+          "next_unlock_amount_apt": null,
+          "next_unlock_time_utc": null,
+          "onchain_total_supply_apt": 1213026422.1918526,
+          "staking_new_issuance_apt": null,
+          "staking_new_issuance_status": "not_separable_from_supply_delta",
+          "staking_reward_rate_per_epoch": 5.936073059360704e-06,
+          "staking_reward_rate_raw_fixed_point64": "109501220528869",
+          "unlock_status": "unavailable_no_verified_official_machine_readable_endpoint"
+        }
+      },
+      "data_age_seconds": 17293.318,
+      "stale_fields_retained": [],
+      "status": "fresh"
+    }
+  },
+  "data_age_seconds": {
+    "chain": 3568.099,
+    "market": 13.244,
+    "slow": 17293.318
+  },
+  "generated_at_utc": "2026-12-15T11:00:26.720Z",
+  "integrity": {
+    "all_categories_present": true,
+    "generation_consistent": true,
+    "market_cross_validation_pass": true,
+    "no_trading_credentials_required": true
+  },
+  "provider_status": {
+    "chain": {
+      "aptos_fullnode": {
+        "attempts": 1,
+        "elapsed_ms": 168,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_chains": {
+        "attempts": 1,
+        "elapsed_ms": 85,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_dex_aptos": {
+        "attempts": 1,
+        "elapsed_ms": 829,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_fees_aptos": {
+        "attempts": 1,
+        "elapsed_ms": 441,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_stablecoins": {
+        "attempts": 1,
+        "elapsed_ms": 26,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      }
+    },
+    "market": {
+      "binance_funding": {
+        "attempts": 1,
+        "elapsed_ms": 103,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "binance_futures": {
+        "attempts": 1,
+        "elapsed_ms": 89,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "binance_open_interest": {
+        "attempts": 1,
+        "elapsed_ms": 87,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "binance_spot": {
+        "attempts": 1,
+        "elapsed_ms": 173,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "coingecko_aptos": {
+        "attempts": 1,
+        "elapsed_ms": 5469,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      }
+    },
+    "slow": {
+      "aptos_staking_config": {
+        "attempts": 1,
+        "elapsed_ms": 88,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "aptos_staking_rewards": {
+        "attempts": 1,
+        "elapsed_ms": 478,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "aptos_supply_view": {
+        "attempts": 1,
+        "elapsed_ms": 142,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_chains": {
+        "attempts": 1,
+        "elapsed_ms": 30,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_decibel_open_interest": {
+        "attempts": 1,
+        "elapsed_ms": 832,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_decibel_revenue": {
+        "attempts": 1,
+        "elapsed_ms": 823,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_dex_aptos": {
+        "attempts": 1,
+        "elapsed_ms": 250,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_dex_solana": {
+        "attempts": 1,
+        "elapsed_ms": 1256,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_dex_sui": {
+        "attempts": 1,
+        "elapsed_ms": 243,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      },
+      "defillama_stablecoins": {
+        "attempts": 1,
+        "elapsed_ms": 66,
+        "error": null,
+        "ok": true,
+        "status_code": 200
+      }
+    }
+  },
+  "request_id": "d26a357f043942ddaefd82e0c717960b",
+  "schema_version": "apt-pipeline-v1",
+  "source": [
+    "Binance",
+    "CoinGecko",
+    "DefiLlama",
+    "Aptos official fullnode"
+  ],
+  "source_timestamp": {
+    "chain": {
+      "aptos_fullnode": "2026-12-15T10:00:59.815Z",
+      "defillama": "2026-12-15T10:00:58.622Z"
+    },
+    "market": {
+      "binance_funding": "2026-12-15T11:00:13.000Z",
+      "binance_futures": "2026-12-15T11:00:09.089Z",
+      "binance_open_interest": "2026-12-15T11:00:10.651Z",
+      "binance_spot": "2026-12-15T11:00:12.006Z",
+      "coingecko": "2026-12-15T10:58:46.000Z"
+    },
+    "slow": {
+      "aptos_fullnode": "2026-12-15T06:12:13.403Z",
+      "defillama": "2026-12-15T06:12:13.403Z"
+    }
+  },
+  "symbol": "APTUSDT"
+}
