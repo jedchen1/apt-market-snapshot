@@ -28,50 +28,50 @@
           "transactions_since_previous_sample": 490815
         }
       },
-      "data_age_seconds": 3300.911,
+      "data_age_seconds": 3584.366,
       "stale_fields_retained": [],
       "status": "fresh"
     },
     "market": {
       "cache_used": false,
-      "collected_at_utc": "2026-12-27T19:55:36.261Z",
+      "collected_at_utc": "2026-12-27T20:00:13.402Z",
       "data": {
         "cross_validation": {
-          "absolute_divergence_bps": 9.646683014039706,
-          "binance_spot_price_usd": 0.3464,
-          "coingecko_price_usd": 0.346066,
+          "absolute_divergence_bps": 7.859817837162907,
+          "binance_spot_price_usd": 0.3462,
+          "coingecko_price_usd": 0.345928,
           "within_100_bps": true
         },
         "perpetual": {
-          "index_price_usd": 0.346355,
-          "last_funding_rate": 1.455e-05,
-          "last_price_usd": 0.3459,
-          "mark_price_usd": 0.3459495,
+          "index_price_usd": 0.3462125,
+          "last_funding_rate": 1.209e-05,
+          "last_price_usd": 0.3456,
+          "mark_price_usd": 0.34561617,
           "next_funding_time_utc": "2026-12-28T00:00:00.000Z",
-          "open_interest_apt": 29988505.2,
-          "quote_volume_24h_usd": 9977334.9631,
+          "open_interest_apt": 29988402.1,
+          "quote_volume_24h_usd": 9977572.12841,
           "source": "Binance USD-M futures public API",
-          "volume_24h_apt": 29062340.2
+          "volume_24h_apt": 29062997.7
         },
         "spot": {
-          "change_24h_percent": 0.174,
+          "change_24h_percent": 0.203,
           "high_24h_usd": 0.3485,
           "low_24h_usd": 0.3385,
-          "price_usd": 0.3464,
-          "quote_volume_24h_usd": 1327213.134459,
+          "price_usd": 0.3462,
+          "quote_volume_24h_usd": 1324450.404712,
           "source": "Binance spot public API",
-          "volume_24h_apt": 3854608.48
+          "volume_24h_apt": 3846605.06
         },
         "valuation_and_supply": {
           "circulating_supply_apt": 895565252.2512887,
-          "fully_diluted_valuation_usd": 419987508.0,
-          "market_cap_usd": 309924856.0,
+          "fully_diluted_valuation_usd": 419820027.0,
+          "market_cap_usd": 309801265.0,
           "max_supply_apt": 2100000000.0,
           "source": "CoinGecko coin market data",
           "total_supply_apt": 1213604562.492561
         }
       },
-      "data_age_seconds": 0.888,
+      "data_age_seconds": 7.202,
       "stale_fields_retained": [],
       "status": "fresh"
     },
@@ -126,17 +126,17 @@
           "unlock_status": "unavailable_no_verified_official_machine_readable_endpoint"
         }
       },
-      "data_age_seconds": 6240.895,
+      "data_age_seconds": 6524.35,
       "stale_fields_retained": [],
       "status": "fresh"
     }
   },
   "data_age_seconds": {
-    "chain": 3300.911,
-    "market": 0.888,
-    "slow": 6240.895
+    "chain": 3584.366,
+    "market": 7.202,
+    "slow": 6524.35
   },
-  "generated_at_utc": "2026-12-27T19:55:37.149Z",
+  "generated_at_utc": "2026-12-27T20:00:20.604Z",
   "integrity": {
     "all_categories_present": true,
     "generation_consistent": true,
@@ -184,14 +184,14 @@
     "market": {
       "binance_funding": {
         "attempts": 1,
-        "elapsed_ms": 85,
+        "elapsed_ms": 83,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "binance_futures": {
         "attempts": 1,
-        "elapsed_ms": 85,
+        "elapsed_ms": 83,
         "error": null,
         "ok": true,
         "status_code": 200
@@ -205,14 +205,14 @@
       },
       "binance_spot": {
         "attempts": 1,
-        "elapsed_ms": 150,
+        "elapsed_ms": 135,
         "error": null,
         "ok": true,
         "status_code": 200
       },
       "coingecko_aptos": {
         "attempts": 1,
-        "elapsed_ms": 478,
+        "elapsed_ms": 249,
         "error": null,
         "ok": true,
         "status_code": 200
@@ -291,7 +291,7 @@
       }
     }
   },
-  "request_id": "543a37397a6c4ac4a714f3e11a578de2",
+  "request_id": "465d2f5f787d4b40b2a7099e2f7def67",
   "schema_version": "apt-pipeline-v1",
   "source": [
     "Binance",
@@ -305,11 +305,11 @@
       "defillama": "2026-12-27T19:00:36.238Z"
     },
     "market": {
-      "binance_funding": "2026-12-27T19:55:36.000Z",
-      "binance_futures": "2026-12-27T19:55:11.698Z",
-      "binance_open_interest": "2026-12-27T19:55:11.699Z",
-      "binance_spot": "2026-12-27T19:55:01.108Z",
-      "coingecko": "2026-12-27T19:54:53.000Z"
+      "binance_funding": "2026-12-27T20:00:13.000Z",
+      "binance_futures": "2026-12-27T20:00:10.026Z",
+      "binance_open_interest": "2026-12-27T20:00:06.309Z",
+      "binance_spot": "2026-12-27T20:00:12.384Z",
+      "coingecko": "2026-12-27T19:58:53.000Z"
     },
     "slow": {
       "aptos_fullnode": "2026-12-27T18:11:36.254Z",
